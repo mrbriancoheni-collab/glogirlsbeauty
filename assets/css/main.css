@@ -727,3 +727,56 @@
   .btn-lg { padding: 14px 24px; font-size: .95rem; }
   .hero__actions { flex-direction: column; }
 }
+
+/* ============================================================
+   MISSING SECTION WRAPPERS (QA fix)
+   ============================================================ */
+.featured-products,
+.new-arrivals,
+.sale-products,
+.shop-categories,
+.brands-section,
+.beauty-blog { width: 100%; }
+
+.hero__content { position: relative; z-index: 1; }
+
+.hero__particles { inset: 0; overflow: hidden; pointer-events: none; position: absolute; }
+
+.no-products-msg {
+  color: #6B7280;
+  font-size: 1rem;
+  margin-top: 32px;
+  text-align: center;
+}
+
+/* Single post */
+.single-post { max-width: 860px; }
+.single-post__hero { border-radius: var(--radius-lg); margin-bottom: 32px; overflow: hidden; }
+.single-post__image { height: 420px; object-fit: cover; width: 100%; }
+.single-post__content { padding: 0 0 40px; }
+.single-post__meta { color: var(--color-text-muted); display: flex; flex-wrap: wrap; font-size: .82rem; gap: 12px; margin-bottom: 16px; }
+.single-post__meta span { align-items: center; display: flex; gap: 4px; }
+.single-post__title { font-size: clamp(1.6rem,3vw,2.4rem); margin-bottom: 24px; }
+.post-tags { border-top: 1px solid #F3F4F6; color: #6B7280; font-size: .88rem; margin-top: 32px; padding-top: 16px; }
+.tag-label { color: var(--color-text-dark); font-weight: 700; margin-right: 6px; }
+.post-tags a { color: var(--color-purple-mid); }
+.post-nav { display: flex; justify-content: space-between; gap: 16px; margin-top: 32px; padding-top: 24px; border-top: 1px solid #F3F4F6; }
+.post-nav__prev a, .post-nav__next a { color: var(--color-purple-mid); font-weight: 600; font-size: .9rem; }
+
+/* Search form */
+.search-form { display: flex; gap: 0; max-width: 480px; margin: 16px auto 0; }
+.search-form label { flex: 1; }
+.search-field { border: 2px solid var(--color-purple-light); border-radius: var(--radius-full) 0 0 var(--radius-full); font-size: .95rem; outline: none; padding: 12px 20px; width: 100%; }
+.search-field:focus { border-color: var(--color-purple-mid); }
+.search-submit { background: var(--gradient-primary); border: none; border-radius: 0 var(--radius-full) var(--radius-full) 0; color: #fff; cursor: pointer; font-weight: 700; padding: 12px 24px; }
+
+/* No results */
+.no-results { padding: 40px 0; text-align: center; }
+.no-results h2 { margin-bottom: 12px; }
+.no-results p { color: #6B7280; margin-bottom: 24px; }
+
+/* btn-sm */
+.btn-sm { font-size: .82rem; padding: 8px 20px; }
+
+/* Scrolled header */
+.site-header.scrolled { box-shadow: 0 4px 30px rgba(124,58,237,.18); }
